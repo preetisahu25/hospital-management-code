@@ -1,0 +1,8 @@
+create table doct(d_id int, name varchar(20), position varchar(10), salary int);
+insert into doct(d_id, name, position, salary) values (1,'preeti','dentist ',10000), (2,'junaid','neurologist', 20000), (3,'yashansh','dermatologist', 30000), (4,'yash','surgen', 30000);
+select*from doct;
+select max(salary) from doct;
+select min(salary) from doct;
+select avg(salary) from doct;
+select count(*) from doct;
+select sum(salary) from doct;
